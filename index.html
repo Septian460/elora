@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ELORA — Timbangan Gizi Cerdas AIoT untuk Pencegahan Stunting</title>
+  <meta name="description"
+    content="ELORA adalah timbangan pintar berbiaya terjangkau dengan AI untuk memantau asupan gizi dan pertumbuhan balita di Posyandu dan rumah. Unduh aplikasinya gratis.">
+  <meta name="theme-color" content="#F4F2FA">
+  <link rel="icon" type="image/png" href="assets/img/logo-elora.png">
+  <link rel="canonical" href="https://elora.id/">
+
+  <!-- Open Graph (NFR-07) — ganti URL absolut sesuai domain final -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="ELORA — Timbangan Gizi Cerdas AIoT">
+  <meta property="og:description"
+    content="Pantau gizi anak secara presisi dalam hitungan detik. Unduh aplikasi ELORA gratis.">
+  <meta property="og:image" content="https://elora.id/assets/img/og-image.jpg">
+  <meta property="og:url" content="https://elora.id/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+  <!-- Material Symbols dibatasi hanya pada ikon yang dipakai, agar unduhan font kecil -->
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=360,account_balance_wallet,android,apartment,backpack,battery_charging_full,bluetooth_searching,check,check_circle,clinical_notes,close,content_copy,crisis_alert,download,edit_note,expand_more,health_and_safety,image,info,insights,memory,menu,notifications_active,photo_camera,play_circle,restart_alt,restaurant,scale,send,sensors,set_meal,verified,verified_user&display=swap">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Preload foto tim (ringan ~20 KB/foto) agar langsung tampil tanpa jeda loading -->
+  <link rel="preload" as="image" href="assets/img/member/kintan.webp" type="image/webp">
+  <link rel="preload" as="image" href="assets/img/member/jihan.webp" type="image/webp">
+  <link rel="preload" as="image" href="assets/img/member/ezar.webp" type="image/webp">
+  <link rel="preload" as="image" href="assets/img/member/aurelio.webp" type="image/webp">
+  <script>document.documentElement.className += " js";</script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <!-- ======================= HEADER ======================= -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="#top">
+        <img class="brand__logo" src="assets/img/logo-elora.png" alt="" width="44" height="44" aria-hidden="true">
+        <span class="brand__name">ELORA</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
+        <a href="#masalah">Masalah</a>
+        <a href="#cara-kerja">Cara Kerja</a>
+        <a href="#perangkat">Perangkat</a>
+        <a href="#aplikasi">Aplikasi</a>
+        <a href="#dampak">Dampak</a>
+        <a href="#tim">Tim</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--primary btn--sm" href="#unduh">Unduh Aplikasi</a>
+        <div class="lang-switch" role="group" aria-label="Pilih bahasa">
+          <button class="lang-switch__btn" type="button" data-lang="id" aria-pressed="true">ID</button>
+          <button class="lang-switch__btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav"
+          aria-label="Buka menu navigasi">
+          <span class="material-symbols-outlined ico-md" aria-hidden="true">menu</span>
+          <span class="nav-toggle__text" aria-hidden="true">Menu</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Navigasi seluler">
+      <ul>
+        <li><a href="#masalah">Masalah</a></li>
+        <li><a href="#cara-kerja">Cara Kerja</a></li>
+        <li><a href="#perangkat">Perangkat</a></li>
+        <li><a href="#aplikasi">Aplikasi</a></li>
+        <li><a href="#dampak">Dampak</a></li>
+        <li><a href="#tim">Tim</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#unduh">Unduh Aplikasi</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" style="padding-top: var(--header-h);">
+    <span id="top"></span>
+
+    <!-- ======================= HERO (PRD 4.1) ======================= -->
+    <section class="hero">
+      <div class="hero__glow hero__glow--a" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--b" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="split split--7-5">
+
+          <div class="hero__copy">
+            <span class="t-eyebrow eyebrow-line text-wisteria">AIoT · Gizi · Pencegahan Stunting</span>
+
+            <h1 class="t-display text-brand">Pantau gizi secara presisi dalam hitungan detik.</h1>
+
+            <p class="t-body-lg text-muted" style="max-width: 36rem;">
+              Timbangan pintar berbiaya terjangkau dengan kecerdasan buatan terintegrasi,
+              untuk membantu deteksi dini malnutrisi di Posyandu dan keluarga Indonesia.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#unduh">
+                <span class="material-symbols-outlined ico-md" aria-hidden="true">download</span>
+                Unduh Aplikasi
+              </a>
+              <a class="btn btn--secondary" href="#cara-kerja">
+                <span class="material-symbols-outlined ico-md" aria-hidden="true">play_circle</span>
+                Lihat Cara Kerja
+              </a>
+            </div>
+          </div>
+
+          <!-- Pratinjau produk bersih & dapat diputar interaktif -->
+          <div>
+            <div class="product-stage" data-orbit tabindex="0"
+              aria-label="Tampilan interaktif produk ELORA. Geser atau gunakan tombol panah untuk memutar.">
+              <div class="product-stage__viewport">
+                <div class="product-stage__model" data-orbit-model>
+                  <img src="assets/img/perangkat-clear.png"
+                    alt="Purwarupa timbangan gizi cerdas ELORA dengan baki penimbang persegi dan lengan kamera di bagian atas."
+                    width="642" height="830" loading="eager" decoding="async" draggable="false">
+                </div>
+                <div class="product-stage__shadow" data-orbit-shadow aria-hidden="true"></div>
+              </div>
+
+              <div class="product-stage__views" role="group" aria-label="Pilih sudut pandang 3D">
+                <button class="pill product-stage__btn" type="button" data-orbit-view="front"
+                  aria-pressed="true">Depan</button>
+                <button class="pill product-stage__btn" type="button" data-orbit-view="right"
+                  aria-pressed="false">Kanan</button>
+                <button class="pill product-stage__btn" type="button" data-orbit-view="back"
+                  aria-pressed="false">Belakang</button>
+                <button class="pill product-stage__btn" type="button" data-orbit-view="left"
+                  aria-pressed="false">Kiri</button>
+                <button class="pill product-stage__btn" type="button" data-orbit-view="top"
+                  aria-pressed="false">Atas</button>
+              </div>
+
+              <div class="product-stage__controls">
+                <span class="pill">
+                  <span class="material-symbols-outlined ico-sm text-wisteria" aria-hidden="true">360</span>
+                  <span>Geser untuk memutar 3D</span>
+                </span>
+                <button class="pill product-stage__btn" type="button" data-orbit-spin aria-pressed="false">
+                  <span class="material-symbols-outlined ico-sm" aria-hidden="true">play_circle</span>
+                  <span>Putar otomatis</span>
+                </button>
+                <button class="pill product-stage__btn" type="button" data-orbit-reset aria-label="Reset posisi produk">
+                  <span class="material-symbols-outlined ico-sm" aria-hidden="true">restart_alt</span>
+                  <span>Reset</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bilah statistik mengambang berdasarkan data SKI 2023 & hasil uji riset ELORA (2026). -->
+        <div class="stat-bar mt-xl reveal">
+          <div class="stat-bar__item">
+            <span class="stat-bar__value text-bahaya" data-count="21.5" data-decimals="1" data-suffix="%">21,5%</span>
+            <span class="t-label text-primary">Stunting balita</span>
+            <p class="t-label-sm text-muted">SKI 2023 · Kemenkes RI</p>
+          </div>
+
+          <div class="stat-bar__item">
+            <span class="stat-bar__value text-brand" data-count="95" data-suffix="%">95%</span>
+            <span class="t-label text-primary">Akurasi timbangan</span>
+            <p class="t-label-sm text-muted">Load cell + HX711</p>
+          </div>
+
+          <div class="stat-bar__item">
+            <span class="stat-bar__value text-aqua" data-count="92" data-suffix="%">92%</span>
+            <span class="t-label text-primary">Akurasi deteksi AI</span>
+            <p class="t-label-sm text-muted">ESP32-CAM + CNN</p>
+          </div>
+
+          <div class="stat-bar__item">
+            <span class="stat-bar__value text-brand" data-count="88.5" data-decimals="1">88,5</span>
+            <span class="t-label text-primary">Skor SUS (Excellent)</span>
+            <p class="t-label-sm text-muted">TAM rata-rata 4,6–4,9</p>
+          </div>
+        </div>
+
+        <a class="scroll-cue" href="#masalah" aria-label="Gulir ke bagian masalah">
+          <span class="scroll-cue__dot" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ======================= PITA KOLABORASI DAERAH (Opsi 1) ======================= -->
+    <section class="partner-band" aria-label="Jejaring kolaborasi Kabupaten Sukoharjo">
+      <div class="container">
+        <p class="partner-band__label t-eyebrow text-muted">Jejaring Riset &amp; Kolaborasi Daerah · Kabupaten Sukoharjo
+        </p>
+        <div class="marquee">
+          <div class="marquee__track">
+            <div class="marquee__group">
+              <span class="partner-chip">
+                <span class="material-symbols-outlined ico-sm" aria-hidden="true">apartment</span>
+                <span class="t-label text-brand">SMA Negeri 1 Sukoharjo</span>
+                <span class="t-label-sm text-muted">Inisiator &amp; Riset</span>
+              </span>
+              <span class="partner-chip" data-needs-verification>
+                <span class="material-symbols-outlined ico-sm" aria-hidden="true">apartment</span>
+                <span class="t-label text-brand">Dinas Mitra 1 (Sukoharjo)</span>
+                <span class="t-label-sm text-muted">Lengkapi nama dinas</span>
+              </span>
+              <span class="partner-chip" data-needs-verification>
+                <span class="material-symbols-outlined ico-sm" aria-hidden="true">apartment</span>
+                <span class="t-label text-brand">Dinas Mitra 2 (Sukoharjo)</span>
+                <span class="t-label-sm text-muted">Lengkapi nama dinas</span>
+              </span>
+              <span class="partner-chip" data-needs-verification>
+                <span class="material-symbols-outlined ico-sm" aria-hidden="true">apartment</span>
+                <span class="t-label text-brand">Dinas Mitra 3 (Sukoharjo)</span>
+                <span class="t-label-sm text-muted">Lengkapi nama dinas</span>
+              </span>
+              <span class="partner-chip">
+                <span class="material-symbols-outlined ico-sm" aria-hidden="true">verified</span>
+                <span class="t-label text-brand">SDG 2 · SDG 3 · SDG 9</span>
+                <span class="t-label-sm text-muted">Keselarasan Program</span>
+              </span>
+            </div>
+
+            <div class="marquee__group marquee__group--dup" aria-hidden="true">
+              <span class="partner-chip">
+                <span class="material-symbols-outlined ico-sm" aria-hidden="true">apartment</span>
+                <span class="t-label text-brand">SMA Negeri 1 Sukoharjo</span>
+                <span class="t-label-sm text-muted">Inisiator &amp; Riset</span>
+              </span>
+              <span class="partner-chip">
+                <span class="material-symbols-outlined ico-sm" aria-hidden="true">apartment</span>
+                <span class="t-label text-brand">Dinas Mitra 1 (Sukoharjo)</span>
+                <span class="t-label-sm text-muted">Lengkapi nama dinas</span>
+              </span>
+              <span class="partner-chip">
+                <span class="material-symbols-outlined ico-sm" aria-hidden="true">apartment</span>
+                <span class="t-label text-brand">Dinas Mitra 2 (Sukoharjo)</span>
+                <span class="t-label-sm text-muted">Lengkapi nama dinas</span>
+              </span>
+              <span class="partner-chip">
+                <span class="material-symbols-outlined ico-sm" aria-hidden="true">apartment</span>
+                <span class="t-label text-brand">Dinas Mitra 3 (Sukoharjo)</span>
+                <span class="t-label-sm text-muted">Lengkapi nama dinas</span>
+              </span>
+              <span class="partner-chip">
+                <span class="material-symbols-outlined ico-sm" aria-hidden="true">verified</span>
+                <span class="t-label text-brand">SDG 2 · SDG 3 · SDG 9</span>
+                <span class="t-label-sm text-muted">Keselarasan Program</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= MASALAH (PRD 4.2) ======================= -->
+    <section class="section section--tint" id="masalah">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="t-eyebrow text-wisteria">01 · Tinjauan lapangan</span>
+          <h2 class="t-h1">Tantangan pemantauan gizi saat ini</h2>
+          <p class="t-body text-muted">Keterbatasan alat, proses manual bertingkat, dan mahalnya teknologi diagnostik
+            memperlambat intervensi bagi balita berisiko.</p>
+        </header>
+
+        <div class="grid grid--3">
+          <article class="card card--tall reveal">
+            <div class="stack-sm">
+              <span class="icon-tile icon-tile--bahaya" aria-hidden="true">
+                <span class="material-symbols-outlined ico-lg">crisis_alert</span>
+              </span>
+              <h3 class="t-h3">Beban gizi tiga lapis</h3>
+              <p class="t-body-sm text-muted">Masalah gizi anak bukan hanya stunting. Data SKI 2023 menunjukkan
+                Indonesia menghadapi tiga masalah sekaligus pada kelompok balita.</p>
+            </div>
+            <div class="inset stack-xs">
+              <div class="row"><span class="t-label-sm text-muted">Stunting (pendek)</span><span
+                  class="t-label text-bahaya">21,5%</span></div>
+              <div class="meter">
+                <div class="meter__fill meter__fill--bahaya" style="width:21.5%"></div>
+              </div>
+              <div class="row"><span class="t-label-sm text-muted">Wasting (kurus akut)</span><span
+                  class="t-label">8,5%</span></div>
+              <div class="meter">
+                <div class="meter__fill" style="width:8.5%"></div>
+              </div>
+              <div class="row"><span class="t-label-sm text-muted">Overweight (gizi lebih)</span><span
+                  class="t-label">4,2%</span></div>
+              <div class="meter">
+                <div class="meter__fill" style="width:4.2%"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card card--tall reveal">
+            <div class="stack-sm">
+              <span class="icon-tile icon-tile--info" aria-hidden="true">
+                <span class="material-symbols-outlined ico-lg">edit_note</span>
+              </span>
+              <h3 class="t-h3">Pencatatan manual di Posyandu</h3>
+              <p class="t-body-sm text-muted">Sebagian besar Posyandu masih mengandalkan pencatatan kertas. Risikonya
+                adalah salah tulis angka, antrean padat, dan lambatnya rekap bulanan.</p>
+            </div>
+            <ul class="inset stack-xs">
+              <li class="flex-center"><span class="material-symbols-outlined ico-sm text-bahaya"
+                  aria-hidden="true">close</span><span class="t-label-sm text-muted">Salah baca timbangan dan alat ukur
+                  tinggi</span></li>
+              <li class="flex-center"><span class="material-symbols-outlined ico-sm text-bahaya"
+                  aria-hidden="true">close</span><span class="t-label-sm text-muted">Buku catatan fisik rusak atau
+                  hilang</span></li>
+              <li class="flex-center"><span class="material-symbols-outlined ico-sm text-bahaya"
+                  aria-hidden="true">close</span><span class="t-label-sm text-muted">Kader kewalahan memasukkan ulang
+                  data</span></li>
+            </ul>
+          </article>
+
+          <article class="card card--tall reveal">
+            <div class="stack-sm">
+              <span class="icon-tile" aria-hidden="true">
+                <span class="material-symbols-outlined ico-lg">account_balance_wallet</span>
+              </span>
+              <h3 class="t-h3">Biaya dan bobot alat</h3>
+              <p class="t-body-sm text-muted">Alat analisis gizi dan antropometri komersial umumnya mahal dan berat,
+                sehingga sulit dibawa kader ke lokasi Posyandu.</p>
+            </div>
+            <div class="inset stack-xs">
+              <div class="row"><span class="t-label-sm text-muted">Qalzy AI Scale</span><span
+                  class="t-label-sm text-muted">Harga tinggi &amp; butuh Wi-Fi stabil</span></div>
+              <div class="row"><span class="t-label-sm text-muted">Natural 3D System</span><span
+                  class="t-label-sm text-muted">Perangkat besar &amp; B2B rumah sakit</span></div>
+              <div class="row"><span class="t-label text-brand">Pendekatan ELORA</span><span
+                  class="t-label text-aqua">Portabel, lokal &amp; terjangkau</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= CARA KERJA (PRD 4.3 & 4.4) ======================= -->
+    <section class="section section--page" id="cara-kerja">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <span class="t-eyebrow text-wisteria">02 · Alur sistem AIoT</span>
+          <h2 class="t-h1">Mekanisme kerja Sense – Think – Act</h2>
+          <p class="t-body text-muted">Integrasi mikrokontroler ESP32-CAM, sensor berat HX711, dan algoritma CNN yang
+            hasilnya langsung tersinkron ke <em>cloud database</em> dan aplikasi pendamping.</p>
+        </header>
+
+        <div class="grid grid--4 steps-grid">
+          <article class="card step reveal">
+            <div class="step__top">
+              <span class="step__num">01</span>
+              <span class="icon-tile" aria-hidden="true"><span
+                  class="material-symbols-outlined ico-md">set_meal</span></span>
+            </div>
+            <h3 class="t-title">Letakkan makanan</h3>
+            <p class="t-body-sm text-muted">Pengguna atau kader meletakkan porsi hidangan lokal di atas permukaan
+              timbangan portabel ELORA.</p>
+            <p class="step__foot">Desain portabel untuk lapangan</p>
+          </article>
+
+          <article class="card step reveal">
+            <div class="step__top">
+              <span class="step__num">02</span>
+              <span class="icon-tile" aria-hidden="true"><span
+                  class="material-symbols-outlined ico-md">photo_camera</span></span>
+            </div>
+            <h3 class="t-title">Sense · Berat &amp; citra</h3>
+            <p class="t-body-sm text-muted">Sensor <em>load cell</em> dengan modul HX711 membaca berat fisik sementara
+              kamera ESP32-CAM memotret makanan.</p>
+            <p class="step__foot">Akurasi ukur berat 95%</p>
+          </article>
+
+          <article class="card step reveal">
+            <div class="step__top">
+              <span class="step__num">03</span>
+              <span class="icon-tile" aria-hidden="true"><span
+                  class="material-symbols-outlined ico-md">memory</span></span>
+            </div>
+            <h3 class="t-title">Think · Klasifikasi CNN</h3>
+            <p class="t-body-sm text-muted">Model <em>Convolutional Neural Network</em> (CNN) mengenali jenis pangan
+              dari bentuk, warna, dan tekstur.</p>
+            <p class="step__foot">Akurasi pengenalan visual 92%</p>
+          </article>
+
+          <article class="card step reveal">
+            <div class="step__top">
+              <span class="step__num">04</span>
+              <span class="icon-tile" aria-hidden="true"><span
+                  class="material-symbols-outlined ico-md">insights</span></span>
+            </div>
+            <h3 class="t-title">Act · Sinkron ke aplikasi</h3>
+            <p class="t-body-sm text-muted">Data dikirim ke <em>cloud database</em> dan tampil di ELORA Companion App
+              sebagai kalori, makronutrien, dan serat.</p>
+            <p class="step__foot">Pemantauan asupan real-time</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= PERANGKAT (PRD 4.5) ======================= -->
+    <section class="section section--tint" id="perangkat">
+      <div class="container">
+        <div class="split">
+          <div class="stack reveal">
+            <span class="t-eyebrow text-wisteria">03 · Purwarupa perangkat keras</span>
+            <h2 class="t-h1">Dirancang untuk dibawa kader ke lapangan</h2>
+            <p class="t-body text-muted">
+              Tidak semua Posyandu punya meja tetap dan colokan listrik. ELORA dirancang ringan, hemat daya,
+              dan mudah dibersihkan agar praktis dipakai berpindah-pindah.
+            </p>
+
+            <div class="grid grid--2">
+              <div class="spec">
+                <span class="material-symbols-outlined ico-md" aria-hidden="true">scale</span>
+                <span><span class="t-label" style="display:block;">Sensor berat</span>
+                  <span class="t-body-sm text-muted">Load cell + HX711 (akurasi 95%)</span></span>
+              </div>
+              <div class="spec">
+                <span class="material-symbols-outlined ico-md" aria-hidden="true">photo_camera</span>
+                <span><span class="t-label" style="display:block;">Kamera &amp; AI</span>
+                  <span class="t-body-sm text-muted">ESP32-CAM + CNN (akurasi 92%)</span></span>
+              </div>
+              <div class="spec">
+                <span class="material-symbols-outlined ico-md" aria-hidden="true">sensors</span>
+                <span><span class="t-label" style="display:block;">Sinkronisasi</span>
+                  <span class="t-body-sm text-muted">Cloud database real-time</span></span>
+              </div>
+              <div class="spec">
+                <span class="material-symbols-outlined ico-md" aria-hidden="true">backpack</span>
+                <span><span class="t-label" style="display:block;">Validasi lapangan</span>
+                  <span class="t-body-sm text-muted">Uji kantin SMA N 1 Sukoharjo</span></span>
+              </div>
+            </div>
+
+            <div class="note">
+              <span class="material-symbols-outlined ico-md" aria-hidden="true">health_and_safety</span>
+              <p class="t-body-sm">Permukaan penimbangan memakai bahan yang aman untuk pangan dan mudah dilap bersih.
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <div class="card tilt-card" data-tilt>
+              <div class="tilt-card__glare" aria-hidden="true"></div>
+              <div class="row" style="margin-bottom:1rem;">
+                <span class="t-label flex-center"><span class="dot" aria-hidden="true"></span>Modul kamera &amp;
+                  sensor</span>
+                <span class="pill">Purwarupa</span>
+              </div>
+              <figure class="media media--tall media--clear" style="margin:0 0 .85rem;">
+                <img id="device-gallery-img" src="assets/img/perangkat-clear.png"
+                  alt="Purwarupa timbangan pintar ELORA tampak depan serong." width="642" height="830" loading="lazy"
+                  decoding="async">
+              </figure>
+              <div class="product-stage__views" role="group" aria-label="Pilih sudut foto produk"
+                style="margin-bottom:1.15rem;" data-device-gallery>
+                <button class="pill product-stage__btn" type="button" data-gallery-src="assets/img/perangkat-clear.png"
+                  aria-pressed="true">Depan</button>
+                <button class="pill product-stage__btn" type="button" data-gallery-src="assets/img/perangkat-kanan.png"
+                  aria-pressed="false">Kanan</button>
+                <button class="pill product-stage__btn" type="button"
+                  data-gallery-src="assets/img/perangkat-belakang.png" aria-pressed="false">Belakang</button>
+                <button class="pill product-stage__btn" type="button" data-gallery-src="assets/img/perangkat-kiri.png"
+                  aria-pressed="false">Kiri</button>
+              </div>
+              <div class="tabs" data-tabs>
+                <div class="tab-list tab-list--compact" role="tablist" aria-label="Komponen perangkat">
+                  <div class="tab-indicator" aria-hidden="true"></div>
+                  <button class="tab-btn" type="button" role="tab" aria-selected="true"
+                    data-tab-target="hw-sensor">Sensor</button>
+                  <button class="tab-btn" type="button" role="tab" aria-selected="false"
+                    data-tab-target="hw-kamera">Kamera AI</button>
+                  <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="hw-baki">Baki
+                    Pangan</button>
+                </div>
+                <div class="tab-panel is-active" id="hw-sensor" role="tabpanel">
+                  <div class="stack-xs">
+                    <div class="inset row"><span class="t-label-sm text-muted">Sensor berat</span><span
+                        class="t-label text-brand">Load cell + HX711</span></div>
+                    <div class="inset row"><span class="t-label-sm text-muted">Akurasi kalibrasi</span><span
+                        class="t-label text-aqua">95% (beban standar lab)</span></div>
+                  </div>
+                </div>
+                <div class="tab-panel" id="hw-kamera" role="tabpanel" hidden>
+                  <div class="stack-xs">
+                    <div class="inset row"><span class="t-label-sm text-muted">Mikrokontroler</span><span
+                        class="t-label text-brand">ESP32-CAM + CNN</span></div>
+                    <div class="inset row"><span class="t-label-sm text-muted">Akurasi visual</span><span
+                        class="t-label text-aqua">92% (bentuk, warna, tekstur)</span></div>
+                  </div>
+                </div>
+                <div class="tab-panel" id="hw-baki" role="tabpanel" hidden>
+                  <div class="stack-xs">
+                    <div class="inset row"><span class="t-label-sm text-muted">Penyimpanan</span><span
+                        class="t-label text-brand">Cloud database real-time</span></div>
+                    <div class="inset row"><span class="t-label-sm text-muted">Desain bodi</span><span
+                        class="t-label text-brand">Portabel &amp; mudah dibersihkan</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= APLIKASI (PRD 4.6) ======================= -->
+    <section class="section section--page" id="aplikasi">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <span class="t-eyebrow text-wisteria">04 · ELORA Companion App</span>
+          <h2 class="t-h1">Pemantauan gizi &amp; manajemen diet dalam satu aplikasi</h2>
+          <p class="t-body text-muted">Teruji dengan skor <strong>System Usability Scale (SUS) 88,5</strong> (kategori
+            <em>Excellent</em>) dan nilai <strong>TAM 4,6–4,9</strong> (<em>Very High</em>).
+          </p>
+        </header>
+
+        <!-- Pratinjau Aplikasi Interaktif dengan Pill Tabs (Arc/beUI Tabs) -->
+        <div class="app-stage reveal tabs" data-tabs style="margin-bottom:2rem;">
+          <div class="tabs__head">
+            <div class="tab-list" role="tablist" aria-label="Pilih layar aplikasi ELORA">
+              <div class="tab-indicator" aria-hidden="true"></div>
+              <button class="tab-btn" type="button" role="tab" aria-selected="true"
+                data-tab-target="app-zscore">Real-Time
+                Tracker</button>
+              <button class="tab-btn" type="button" role="tab" aria-selected="false"
+                data-tab-target="app-porsi">Stunting
+                &amp; Gizi</button>
+              <button class="tab-btn" type="button" role="tab" aria-selected="false"
+                data-tab-target="app-riwayat">Histori &amp; AI</button>
+            </div>
+          </div>
+
+          <div class="tab-panel is-active" id="app-zscore" role="tabpanel">
+            <div class="split">
+              <div class="stack-sm">
+                <span class="pill pill--status pill--info" style="justify-self:start;">Dietary Management
+                  Dashboard</span>
+                <h3 class="t-h2">Pantau progres kalori &amp; makronutrien harian</h3>
+                <p class="t-body-sm text-muted">Menampilkan <em>Last Scale Weight</em> dari timbangan serta progres
+                  harian Kalori, Protein, Karbohidrat, Lemak, dan Serat secara langsung.</p>
+                <div class="row inset">
+                  <span class="t-label-sm text-muted">Evaluasi kebergunaan (SUS)</span>
+                  <span class="pill pill--status pill--normal"><span class="material-symbols-outlined ico-sm"
+                      aria-hidden="true">check_circle</span>88,5 / 100 (Excellent)</span>
+                </div>
+              </div>
+              <div class="inset stack-xs">
+                <div class="row">
+                  <span class="t-label">Today&apos;s Progress</span>
+                  <span class="t-label-sm text-muted">Target harian</span>
+                </div>
+                <div class="row"><span class="t-label-sm text-muted">Kalori</span><span
+                    class="t-label-sm text-brand">1.450 / 2.226 kkal</span></div>
+                <div class="meter meter--thin">
+                  <div class="meter__fill" style="width:65%"></div>
+                </div>
+                <div class="row"><span class="t-label-sm text-muted">Protein</span><span
+                    class="t-label-sm text-brand">112 / 172 g</span></div>
+                <div class="meter meter--thin">
+                  <div class="meter__fill meter__fill--aqua" style="width:65%"></div>
+                </div>
+                <div class="row"><span class="t-label-sm text-muted">Karbohidrat</span><span
+                    class="t-label-sm text-brand">250 / 432 g</span></div>
+                <div class="meter meter--thin">
+                  <div class="meter__fill" style="width:58%"></div>
+                </div>
+                <div class="row"><span class="t-label-sm text-muted">Lemak &amp; Serat</span><span
+                    class="t-label-sm text-brand">52 / 90 g · 24 / 45 g</span></div>
+                <div class="meter meter--thin">
+                  <div class="meter__fill meter__fill--aqua" style="width:55%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="app-porsi" role="tabpanel" hidden>
+            <div class="split">
+              <div class="stack-sm">
+                <span class="pill pill--status pill--normal" style="justify-self:start;">Stunting Prevention
+                  Monitor</span>
+                <h3 class="t-h2">Pantau status gizi &amp; pertumbuhan standar WHO</h3>
+                <p class="t-body-sm text-muted">Menggabungkan <em>Food Nutritional Composition</em> dengan klasifikasi
+                  antropometri WHO (stunting, wasting, overweight) untuk deteksi dini risiko malnutrisi.</p>
+              </div>
+              <div class="inset stack-xs">
+                <div class="row">
+                  <span class="t-label">Grafik pertumbuhan anak</span>
+                  <span class="t-label-sm text-muted">Ilustrasi rujukan WHO</span>
+                </div>
+                <svg viewBox="0 0 240 96" role="img"
+                  aria-label="Grafik contoh: kurva pertumbuhan anak mengikuti garis rujukan standar."
+                  style="width:100%;height:8.5rem;">
+                  <path d="M 8 82 Q 65 58, 120 42 T 232 16" fill="none" stroke="#9A93B5" stroke-dasharray="5 5"
+                    stroke-width="2"></path>
+                  <path class="chart-line-anim" d="M 8 86 Q 55 62, 110 48 T 222 24" fill="none" stroke="#3F5C94"
+                    stroke-linecap="round" stroke-width="3.5"></path>
+                  <circle cx="222" cy="24" r="5.5" fill="#2E4470"></circle>
+                </svg>
+                <div class="row">
+                  <span class="t-label-sm text-muted">TB/U &amp; BB/U</span>
+                  <span class="t-label-sm text-aqua">Dalam rentang normal</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="app-riwayat" role="tabpanel" hidden>
+            <div class="split">
+              <div class="stack-sm">
+                <span class="pill" style="justify-self:start;">Histori Nutrisi &amp; AI Consultation</span>
+                <h3 class="t-h2">Kalender asupan, konsultasi &amp; rekomendasi menu AI</h3>
+                <p class="t-body-sm text-muted">Dilengkapi kalender <em>Histori Nutrisi</em> beserta fitur tanya-jawab
+                  gizi dan rekomendasi menu berbasis AI untuk membantu pemenuhan gizi harian.</p>
+              </div>
+              <div class="inset stack-xs">
+                <div class="row"><span class="t-label-sm text-muted">Perceived Usefulness (TAM)</span><span
+                    class="t-label text-brand">4,9 / 5 (Very High)</span></div>
+                <div class="row"><span class="t-label-sm text-muted">Perceived Ease of Use (TAM)</span><span
+                    class="t-label text-brand">4,7 / 5 (Very High)</span></div>
+                <div class="row"><span class="t-label-sm text-muted">Attitude Towards Using (TAM)</span><span
+                    class="t-label text-brand">4,6 / 5 (Very High)</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card card--tall reveal">
+            <div class="stack-sm">
+              <div class="row">
+                <span class="t-label-sm text-muted">Layar 01 · Antropometri</span>
+                <span class="pill pill--status pill--info">Standar WHO</span>
+              </div>
+              <h3 class="t-h3">Kurva pertumbuhan Z-score</h3>
+              <p class="t-body-sm text-muted">Grafik tinggi dan berat badan anak dibandingkan standar pertumbuhan WHO.
+              </p>
+
+              <div class="inset stack-xs">
+                <div class="row">
+                  <span class="t-label">Contoh data anak</span>
+                  <span class="pill pill--status pill--normal">
+                    <span class="material-symbols-outlined ico-sm" aria-hidden="true">check_circle</span>Normal
+                  </span>
+                </div>
+                <svg viewBox="0 0 200 80" role="img"
+                  aria-label="Grafik contoh: kurva pertumbuhan anak mengikuti garis rujukan standar."
+                  style="width:100%;height:6rem;">
+                  <path d="M 0 70 Q 50 50, 100 35 T 200 15" fill="none" stroke="#9A93B5" stroke-dasharray="4 4"
+                    stroke-width="2"></path>
+                  <path d="M 0 75 Q 45 52, 90 42 T 190 22" fill="none" stroke="#3F5C94" stroke-linecap="round"
+                    stroke-width="3"></path>
+                  <circle cx="190" cy="22" r="5" fill="#2E4470"></circle>
+                </svg>
+                <div class="row">
+                  <span class="t-label-sm text-muted">BB/U: +0,2 SD</span>
+                  <span class="t-label-sm text-muted">TB/U: −0,4 SD</span>
+                </div>
+              </div>
+            </div>
+            <p class="t-label-sm text-muted">Ilustrasi antarmuka. Ganti dengan tangkapan layar aplikasi sebenarnya.</p>
+          </article>
+
+          <article class="card card--tall reveal">
+            <div class="stack-sm">
+              <div class="row">
+                <span class="t-label-sm text-muted">Layar 02 · Pindai porsi</span>
+                <span class="pill">Hasil deteksi</span>
+              </div>
+              <h3 class="t-h3">Rincian kandungan satu piring</h3>
+              <p class="t-body-sm text-muted">Rincian makronutrien dari porsi yang baru ditimbang, dengan opsi
+                mengoreksi label secara manual.</p>
+
+              <div class="inset stack-xs">
+                <div class="row">
+                  <span class="t-label">Nasi, bayam &amp; telur</span>
+                  <span class="t-label text-brand">210 kkal</span>
+                </div>
+                <div class="row"><span class="t-label-sm text-muted">Protein</span><span
+                    class="t-label-sm text-brand">9,2 g</span></div>
+                <div class="meter meter--thin">
+                  <div class="meter__fill" style="width:70%"></div>
+                </div>
+                <div class="row"><span class="t-label-sm text-muted">Karbohidrat</span><span
+                    class="t-label-sm text-brand">31,0 g</span></div>
+                <div class="meter meter--thin">
+                  <div class="meter__fill meter__fill--aqua" style="width:55%"></div>
+                </div>
+              </div>
+            </div>
+            <p class="t-label-sm text-muted">Ilustrasi antarmuka. Ganti dengan tangkapan layar aplikasi sebenarnya.</p>
+          </article>
+
+          <article class="card card--tall reveal">
+            <div class="stack-sm">
+              <div class="row">
+                <span class="t-label-sm text-muted">Layar 03 · Histori &amp; AI</span>
+                <span class="pill pill--status pill--info">Tersedia di aplikasi</span>
+              </div>
+              <h3 class="t-h3">Histori nutrisi &amp; konsultasi AI</h3>
+              <p class="t-body-sm text-muted">Kalender histori bulanan, ringkasan harian, serta tanya-jawab dan
+                rekomendasi menu berbasis AI sesuai kebutuhan gizi.</p>
+
+              <div class="inset stack-xs">
+                <div class="row"><span class="t-label-sm text-muted">Navigasi aplikasi</span><span
+                    class="t-label-sm text-brand">Home · History · Scale · AI</span></div>
+                <div class="row"><span class="t-label-sm text-muted">Skor kebergunaan SUS</span><span
+                    class="t-label text-aqua">88,5 (Excellent)</span></div>
+              </div>
+            </div>
+            <p class="t-label-sm text-muted">Berdasarkan hasil uji perangkat lunak &amp; antarmuka ELORA (2026).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= DAMPAK, SDG & KOLABORASI (PRD 4.7) ======================= -->
+    <section class="section section--tint" id="dampak">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="t-eyebrow text-wisteria">05 · Dampak &amp; kolaborasi</span>
+          <h2 class="t-h1">Keselarasan SDG &amp; kemitraan daerah</h2>
+          <p class="t-body text-muted">ELORA diarahkan untuk mendukung tiga tujuan SDG yang berkaitan langsung dengan
+            gizi anak dan kemandirian teknologi, serta bersinergi dengan pemangku kepentingan di Kabupaten Sukoharjo.
+          </p>
+        </header>
+
+        <div class="grid grid--3">
+          <article class="card card--tall reveal">
+            <div class="stack-sm">
+              <div class="sdg-badge">
+                <img src="assets/img/sdg-2.png" alt="Logo SDG 2: Zero Hunger (Tanpa Kelaparan)" width="80" height="80"
+                  loading="lazy" decoding="async">
+              </div>
+              <h3 class="t-h3">SDG 2 — Tanpa kelaparan</h3>
+              <p class="t-body-sm text-muted">Mendukung upaya mengakhiri malnutrisi balita melalui pencatatan asupan
+                yang lebih akurat dan edukasi menu pangan lokal.</p>
+            </div>
+          </article>
+          <article class="card card--tall reveal">
+            <div class="stack-sm">
+              <div class="sdg-badge">
+                <img src="assets/img/sdg-3.png"
+                  alt="Logo SDG 3: Good Health and Well-Being (Kehidupan Sehat dan Sejahtera)" width="80" height="80"
+                  loading="lazy" decoding="async">
+              </div>
+              <h3 class="t-h3">SDG 3 — Kehidupan sehat</h3>
+              <p class="t-body-sm text-muted">Membantu skrining pertumbuhan anak usia dini agar tanda masalah gizi
+                terlihat lebih awal oleh kader dan orang tua.</p>
+            </div>
+          </article>
+          <article class="card card--tall reveal">
+            <div class="stack-sm">
+              <div class="sdg-badge">
+                <img src="assets/img/sdg-9.png"
+                  alt="Logo SDG 9: Industry, Innovation and Infrastructure (Industri, Inovasi, dan Infrastruktur)"
+                  width="80" height="80" loading="lazy" decoding="async">
+              </div>
+              <h3 class="t-h3">SDG 9 — Inovasi &amp; infrastruktur</h3>
+              <p class="t-body-sm text-muted">Mengembangkan perangkat kesehatan primer dengan komponen yang dapat
+                dirakit di dalam negeri.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="card partner-panel reveal mt-xl">
+          <div class="partner-panel__head">
+            <div class="stack-xs">
+              <span class="t-eyebrow text-wisteria">Sinergi kelembagaan · Kabupaten Sukoharjo</span>
+              <h3 class="t-h2">Kolaborasi bersama dinas &amp; instansi daerah</h3>
+              <p class="t-body-sm text-muted">Menjembatani inovasi riset sekolah dengan kebutuhan pemantauan gizi di
+                tingkat daerah.</p>
+            </div>
+            <a class="btn btn--secondary btn--sm" href="#kontak">Ajukan kolaborasi</a>
+          </div>
+
+          <div class="grid grid--3">
+            <div class="partner-card" data-needs-verification>
+              <div class="row">
+                <span class="t-label text-brand">Dinas Mitra 1 · Sukoharjo</span>
+                <span class="pill pill--status pill--info">Lengkapi status</span>
+              </div>
+              <p class="t-body-sm text-muted">Isi dengan nama dinas dan bentuk kerja sama nyatanya (misal: audiensi,
+                dukungan validasi, atau uji coba lapangan).</p>
+            </div>
+
+            <div class="partner-card" data-needs-verification>
+              <div class="row">
+                <span class="t-label text-brand">Dinas Mitra 2 · Sukoharjo</span>
+                <span class="pill pill--status pill--info">Lengkapi status</span>
+              </div>
+              <p class="t-body-sm text-muted">Isi dengan nama dinas dan ruang lingkup kolaborasi yang telah
+                dijalankan bersama tim ELORA.</p>
+            </div>
+
+            <div class="partner-card" data-needs-verification>
+              <div class="row">
+                <span class="t-label text-brand">Dinas Mitra 3 · Sukoharjo</span>
+                <span class="pill pill--status pill--info">Lengkapi status</span>
+              </div>
+              <p class="t-body-sm text-muted">Isi dengan nama dinas/instansi pendukung serta peranannya dalam
+                pengembangan atau sosialisasi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= TIM (PRD 4.8) ======================= -->
+    <section class="section section--page" id="tim">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <span class="t-eyebrow text-wisteria">06 · Tim pengembang</span>
+          <h2 class="t-h1">Tim peneliti di balik ELORA</h2>
+          <p class="t-body text-muted">Dikembangkan melalui riset 5 bulan (Juni–Oktober 2026) di SMA Negeri 1 Sukoharjo,
+            Jawa Tengah.</p>
+        </header>
+
+        <div class="grid grid--4">
+          <article class="card member reveal">
+            <button class="member__avatar member__avatar--btn" type="button"
+              data-lightbox-src="assets/img/member/kintan-full.webp"
+              data-lightbox-name="Kientana Tiara Djendra"
+              data-lightbox-role="Tim Peneliti &amp; Pengembang · SMA Negeri 1 Sukoharjo"
+              aria-label="Lihat foto penuh Kientana Tiara Djendra">
+              <img src="assets/img/member/kintan.webp" alt="Foto Kientana Tiara Djendra, anggota tim peneliti ELORA"
+                width="400" height="400" loading="eager" decoding="sync">
+            </button>
+            <h3 class="t-title">Kientana Tiara Djendra</h3>
+            <span class="t-label text-wisteria">Tim Peneliti &amp; Pengembang</span>
+            <span class="t-body-sm text-muted">SMA Negeri 1 Sukoharjo</span>
+          </article>
+          <article class="card member reveal">
+            <button class="member__avatar member__avatar--btn" type="button"
+              data-lightbox-src="assets/img/member/jihan-full.webp"
+              data-lightbox-name="Zahra Jihan Jayanta"
+              data-lightbox-role="Tim Peneliti &amp; Pengembang · SMA Negeri 1 Sukoharjo"
+              aria-label="Lihat foto penuh Zahra Jihan Jayanta">
+              <img src="assets/img/member/jihan.webp" alt="Foto Zahra Jihan Jayanta, anggota tim peneliti ELORA"
+                width="400" height="400" loading="eager" decoding="sync">
+            </button>
+            <h3 class="t-title">Zahra Jihan Jayanta</h3>
+            <span class="t-label text-wisteria">Tim Peneliti &amp; Pengembang</span>
+            <span class="t-body-sm text-muted">SMA Negeri 1 Sukoharjo</span>
+          </article>
+          <article class="card member reveal">
+            <button class="member__avatar member__avatar--btn" type="button"
+              data-lightbox-src="assets/img/member/ezar-full.webp"
+              data-lightbox-name="Ezar Arya Javiero"
+              data-lightbox-role="Tim Peneliti &amp; Pengembang · SMA Negeri 1 Sukoharjo"
+              aria-label="Lihat foto penuh Ezar Arya Javiero">
+              <img src="assets/img/member/ezar.webp" alt="Foto Ezar Arya Javiero, anggota tim peneliti ELORA"
+                width="400" height="400" loading="eager" decoding="sync">
+            </button>
+            <h3 class="t-title">Ezar Arya Javiero</h3>
+            <span class="t-label text-wisteria">Tim Peneliti &amp; Pengembang</span>
+            <span class="t-body-sm text-muted">SMA Negeri 1 Sukoharjo</span>
+          </article>
+          <article class="card member reveal">
+            <button class="member__avatar member__avatar--btn" type="button"
+              data-lightbox-src="assets/img/member/aurelio-full.webp"
+              data-lightbox-name="Aurelio Wibisono"
+              data-lightbox-role="Tim Peneliti &amp; Pengembang · SMA Negeri 1 Sukoharjo"
+              aria-label="Lihat foto penuh Aurelio Wibisono">
+              <img src="assets/img/member/aurelio.webp" alt="Foto Aurelio Wibisono, anggota tim peneliti ELORA"
+                width="400" height="400" loading="eager" decoding="sync">
+            </button>
+            <h3 class="t-title">Aurelio Wibisono</h3>
+            <span class="t-label text-wisteria">Tim Peneliti &amp; Pengembang</span>
+            <span class="t-body-sm text-muted">SMA Negeri 1 Sukoharjo</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= FAQ (PRD 4.9) ======================= -->
+    <section class="section section--tint" id="faq">
+      <div class="container container--narrow">
+        <header class="section-head section-head--center reveal">
+          <span class="t-eyebrow text-wisteria">07 · Tanya jawab</span>
+          <h2 class="t-h1">Pertanyaan yang sering diajukan</h2>
+        </header>
+
+        <div class="faq">
+          <details class="faq__item">
+            <summary class="faq__q">
+              Apakah ELORA alat medis?
+              <span class="material-symbols-outlined ico-md" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="faq__a">
+              <p class="t-body-sm"><strong>Bukan.</strong> ELORA adalah alat bantu pemantauan dan edukasi gizi, bukan
+                alat diagnostik, dan tidak menggantikan pemeriksaan tenaga kesehatan.</p>
+              <p class="t-body-sm">Penetapan diagnosis gizi buruk maupun tindakan medis tetap menjadi wewenang dokter
+                atau tenaga kesehatan di Puskesmas.</p>
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__q">
+              Apakah aplikasinya gratis?
+              <span class="material-symbols-outlined ico-md" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="faq__a">
+              <p class="t-body-sm">Ya. Aplikasi ELORA dapat diunduh gratis untuk kader Posyandu maupun orang tua yang
+                mengikuti uji coba komunitas.</p>
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__q">
+              Apakah aplikasi bisa dipakai tanpa timbangan ELORA?
+              <span class="material-symbols-outlined ico-md" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="faq__a">
+              <p class="t-body-sm" data-needs-verification>Jawaban ini wajib dipastikan sebelum tayang, karena
+                menentukan siapa yang pantas diajak mengunduh. Bila aplikasi hanya berfungsi bersama perangkat, hal itu
+                harus dinyatakan terus terang di sini dan di halaman unduh.</p>
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__q">
+              Perangkat apa saja yang didukung?
+              <span class="material-symbols-outlined ico-md" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="faq__a">
+              <p class="t-body-sm">Aplikasi ELORA mendukung ponsel dengan sistem operasi Android 8.0 (Oreo) atau lebih
+                baru. Versi iOS saat ini belum tersedia.</p>
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__q">
+              Bagaimana data anak disimpan dan dilindungi?
+              <span class="material-symbols-outlined ico-md" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="faq__a">
+              <p class="t-body-sm">Pengumpulan dan pemrosesan data mengikuti UU Pelindungan Data Pribadi No. 27 Tahun
+                2022, dengan persetujuan orang tua atau wali sebagai dasar pemrosesan.</p>
+              <p class="t-body-sm" data-needs-verification>Lengkapi penjelasan teknis penyimpanan hanya dengan mekanisme
+                yang benar-benar sudah diterapkan.</p>
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__q">
+              Bagaimana institusi dapat bekerja sama?
+              <span class="material-symbols-outlined ico-md" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="faq__a">
+              <p class="t-body-sm">Puskesmas, Dinas Kesehatan, sekolah, dan program CSR dapat menghubungi tim melalui
+                formulir kemitraan di bagian bawah halaman ini.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= UNDUH & KEMITRAAN (PRD 4.10 & 5) ======================= -->
+    <section class="section section--page" id="unduh">
+      <div class="container">
+        <div class="split split--5-7">
+
+          <!-- Kotak unduh -->
+          <div class="download-box reveal">
+            <div class="stack">
+              <span class="pill pill--onDark">
+                <span class="material-symbols-outlined ico-sm" aria-hidden="true">verified</span>
+                <span data-app-version>Versi v1.0.0</span>
+              </span>
+              <h2 class="t-h1">Unduh aplikasi ELORA</h2>
+              <p class="t-body" style="color: rgba(255,255,255,.9);">
+                Berkas pemasang untuk ponsel Android. Karena aplikasi belum tersedia di Play Store,
+                Anda perlu mengizinkan pemasangan dari sumber lain. Panduan lengkapnya tersedia di halaman unduh.
+              </p>
+              <ul class="checklist">
+                <li><span class="material-symbols-outlined ico-md" aria-hidden="true">check_circle</span>
+                  <span class="t-body-sm" data-app-size>Ukuran berkas: 203 MB</span>
+                </li>
+                <li><span class="material-symbols-outlined ico-md" aria-hidden="true">check_circle</span>
+                  <span class="t-body-sm" data-app-minos>Android minimum: Android 8.0+</span>
+                </li>
+                <li><span class="material-symbols-outlined ico-md" aria-hidden="true">check_circle</span>
+                  <span class="t-body-sm">Tanpa iklan dan tanpa pelacak komersial</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <a class="btn btn--onDark btn--block" id="download-btn"
+                href="https://github.com/Septian460/elora/releases/download/v1.0.0/elora.apk"
+                data-apk-url="https://github.com/Septian460/elora/releases/download/v1.0.0/elora.apk">
+                <span class="material-symbols-outlined ico-md" aria-hidden="true">android</span>
+                Unduh paket APK (203 MB)
+              </a>
+              <a class="meta t-label-sm" href="unduh.html" style="text-decoration:underline;">
+                Lihat panduan pemasangan &amp; detail rilis
+              </a>
+            </div>
+          </div>
+
+          <!-- Formulir kemitraan -->
+          <div class="card reveal" id="kontak">
+            <header class="stack-xs" style="margin-bottom:1.5rem;">
+              <span class="t-eyebrow text-wisteria">Kolaborasi</span>
+              <h2 class="t-h2">Formulir kemitraan institusi</h2>
+              <p class="t-body-sm text-muted">Tertarik mencoba purwarupa ELORA di wilayah kerja Anda? Isi formulir
+                berikut dan tim kami akan menghubungi.</p>
+            </header>
+
+            <form class="form" id="partnership-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+              <input type="hidden" name="access_key" value="e457738c-c168-4c24-b986-61313ad97701">
+              <div class="grid grid--2" style="gap:1.25rem;">
+                <div class="field">
+                  <label for="nama">Nama lengkap</label>
+                  <input type="text" id="nama" name="nama" autocomplete="name" required placeholder="Nama Anda">
+                </div>
+                <div class="field">
+                  <label for="institusi">Instansi</label>
+                  <input type="text" id="institusi" name="institusi" autocomplete="organization" required
+                    placeholder="Puskesmas / sekolah / dinas">
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="email">Surel</label>
+                <input type="email" id="email" name="email" autocomplete="email" required
+                  placeholder="nama@instansi.go.id">
+              </div>
+
+              <div class="field">
+                <label for="pesan">Rencana kerja sama</label>
+                <textarea id="pesan" name="pesan" rows="3" required
+                  placeholder="Ceritakan singkat rencana penerapan di wilayah Anda."></textarea>
+              </div>
+
+              <div class="consent">
+                <input type="checkbox" id="persetujuan" name="persetujuan" required>
+                <label class="t-body-sm" for="persetujuan">
+                  Saya menyetujui pemrosesan data pada formulir ini sesuai
+                  <a href="privasi.html" style="color:var(--brand-wisteria-700);text-decoration:underline;">Kebijakan
+                    Privasi</a>.
+                </label>
+              </div>
+
+              <!-- Perangkap spam sederhana, disembunyikan dari pengguna -->
+              <div class="visually-hidden" aria-hidden="true">
+                <label for="website">Jangan isi kolom ini</label>
+                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+
+              <div>
+                <button class="btn btn--primary" type="submit">
+                  <span class="material-symbols-outlined ico-md" aria-hidden="true">send</span>
+                  Kirim permohonan
+                </button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================= FOOTER (PRD 4.11) ======================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom:1rem;">
+            <img class="brand__logo" src="assets/img/logo-elora.png" alt="" width="44" height="44" aria-hidden="true">
+            <span class="brand__name">ELORA</span>
+          </div>
+          <p class="t-body-sm text-muted" style="max-width:24rem;">
+            Ekosistem AIoT untuk pemantauan gizi dan pertumbuhan balita, serta digitalisasi pencatatan Posyandu.
+          </p>
+          <p class="pill" style="margin-top:1rem;">
+            <span class="dot" aria-hidden="true"></span>Status: purwarupa, tahap validasi lapangan
+          </p>
+        </div>
+
+        <nav class="footer-col" aria-labelledby="f-nav">
+          <h2 id="f-nav">Navigasi</h2>
+          <ul>
+            <li><a href="#masalah">Masalah</a></li>
+            <li><a href="#cara-kerja">Cara kerja</a></li>
+            <li><a href="#perangkat">Perangkat</a></li>
+            <li><a href="#aplikasi">Aplikasi</a></li>
+            <li><a href="#dampak">Dampak</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-labelledby="f-keb">
+          <h2 id="f-keb">Kemitraan &amp; kebijakan</h2>
+          <ul>
+            <li><a href="#kontak">Kerja sama institusi</a></li>
+            <li><a href="privasi.html">Kebijakan privasi</a></li>
+            <li><a href="unduh.html">Halaman unduh</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col">
+          <h2>Kontak</h2>
+          <p class="t-body-sm text-muted" style="margin-bottom:.75rem;">Terbuka untuk kolaborasi riset dan uji coba
+            lapangan bersama fasilitas kesehatan primer.</p>
+          <p class="t-body-sm text-muted">Surel: <a href="mailto:halo@elora.id"
+              style="color:var(--brand-wisteria-700);text-decoration:underline;">halo@elora.id</a></p>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <p class="t-label flex-center text-brand">
+          <span class="material-symbols-outlined ico-sm" aria-hidden="true">verified_user</span>
+          Penafian kesehatan
+        </p>
+        <p class="t-body-sm text-muted">
+          ELORA adalah purwarupa alat bantu skrining pertumbuhan dan edukasi gizi, bukan alat medis diagnostik.
+          Klasifikasi status pertumbuhan mengacu pada standar antropometri WHO dan Kementerian Kesehatan RI.
+          Seluruh penetapan diagnosis, terapi gizi klinis, dan rujukan balita gizi buruk wajib ditangani oleh
+          tenaga kesehatan berwenang.
+        </p>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="t-label-sm">© <span id="year">2026</span> ELORA · SMA Negeri 1 Sukoharjo. Seluruh hak cipta
+          dilindungi.</p>
+        <nav aria-label="Tautan kebijakan">
+          <a class="t-label-sm" href="privasi.html">Kebijakan privasi</a>
+          <a class="t-label-sm" href="#faq">FAQ</a>
+          <a class="t-label-sm" href="#kontak">Kontak</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js" defer></script>
+  <script src="js/logo-data.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/elora-3d.js" defer></script>
+</body>
+
+</html>

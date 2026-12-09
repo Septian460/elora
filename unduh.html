@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unduh Aplikasi ELORA</title>
+  <meta name="description"
+    content="Unduh aplikasi ELORA untuk Android, lengkap dengan panduan pemasangan dan informasi versi.">
+  <meta name="theme-color" content="#F4F2FA">
+  <link rel="icon" type="image/png" href="assets/img/logo-elora.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=android,arrow_back,check,check_circle,content_copy,download,info,menu,warning&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.className += " js";</script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html">
+        <img class="brand__logo" src="assets/img/logo-elora.png" alt="" width="44" height="44" aria-hidden="true">
+        <span><span class="brand__name">ELORA</span></span>
+      </a>
+      <div class="header-actions">
+        <a class="btn btn--secondary btn--sm" href="index.html">Kembali ke beranda</a>
+        <div class="lang-switch" role="group" aria-label="Pilih bahasa">
+          <button class="lang-switch__btn" type="button" data-lang="id" aria-pressed="true">ID</button>
+          <button class="lang-switch__btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" style="padding-top: var(--header-h);">
+    <section class="section section--aurora">
+      <div class="container container--narrow">
+
+        <header class="section-head">
+          <span class="t-eyebrow text-wisteria">Unduh</span>
+          <h1 class="t-h1">Unduh aplikasi ELORA untuk Android</h1>
+          <p class="t-body text-muted">Berkas pemasang disediakan langsung oleh tim ELORA. Baca keterangan di bawah
+            sebelum memasang.</p>
+        </header>
+
+        <div class="card stack" style="margin-bottom:2rem;">
+          <div class="row">
+            <span class="t-label text-muted">Versi</span><span class="t-label text-brand">v1.0.0</span>
+          </div>
+          <div class="row">
+            <span class="t-label text-muted">Ukuran berkas</span><span class="t-label text-brand">203 MB</span>
+          </div>
+          <div class="row">
+            <span class="t-label text-muted">Android minimum</span><span class="t-label text-brand">Android 8.0+</span>
+          </div>
+          <div class="row">
+            <span class="t-label text-muted">Tanggal rilis</span><span class="t-label text-brand">13 September 2026</span>
+          </div>
+          <div class="inset">
+            <div class="hash-row" style="margin-bottom:.35rem;">
+              <span class="t-label-sm text-muted">SHA-256</span>
+              <button class="copy-btn" type="button" data-copy-target="sha256-download" aria-label="Salin checksum SHA-256">
+                <span class="material-symbols-outlined ico-sm" aria-hidden="true">content_copy</span>
+                <span>Salin SHA-256</span>
+              </button>
+            </div>
+            <code class="t-label-sm" id="sha256-download"
+              style="word-break:break-all;">edca5e880f3ce47d11f053a440cad7135788a0ba9ed35c19b096653a5553cfc4</code>
+          </div>
+          <a class="btn btn--primary btn--block"
+            href="https://github.com/Septian460/elora/releases/download/v1.0.0/elora.apk">
+            <span class="material-symbols-outlined ico-md" aria-hidden="true">android</span>
+            Unduh berkas APK (203 MB)
+          </a>
+        </div>
+
+        <div class="note" style="margin-bottom:2.5rem;">
+          <span class="material-symbols-outlined ico-md" aria-hidden="true">info</span>
+          <p class="t-body-sm">
+            Berkas ini belum tersedia di Google Play Store, sehingga Android akan meminta izin sebelum memasangnya.
+            Ini normal untuk aplikasi yang dibagikan langsung oleh pengembang, dan izin tersebut dapat dimatikan lagi
+            setelah pemasangan selesai.
+          </p>
+        </div>
+
+        <h2 class="t-h2" style="margin-bottom:.75rem;">Cara memasang</h2>
+        <div class="install-progress" id="install-progress">
+          <div class="row">
+            <span class="t-label-sm text-muted">Tandai langkah yang sudah Anda selesaikan</span>
+            <span class="t-label-sm text-brand" id="install-progress-text">0 / 4 langkah</span>
+          </div>
+          <div class="meter meter--thin">
+            <div class="meter__fill meter__fill--aqua" id="install-progress-bar" style="width:0%"></div>
+          </div>
+        </div>
+        <ol class="install-stepper" id="install-stepper">
+          <li>
+            <button class="card install-step" type="button" aria-pressed="false">
+              <span class="install-step__check" aria-hidden="true">1</span>
+              <span>
+                <span class="t-title" style="display:block;">1. Unduh berkasnya</span>
+                <span class="t-body-sm text-muted">Tekan tombol unduh di atas. Berkas tersimpan di folder <em>Download</em> ponsel Anda.</span>
+              </span>
+            </button>
+          </li>
+          <li>
+            <button class="card install-step" type="button" aria-pressed="false">
+              <span class="install-step__check" aria-hidden="true">2</span>
+              <span>
+                <span class="t-title" style="display:block;">2. Buka berkas yang terunduh</span>
+                <span class="t-body-sm text-muted">Buka notifikasi unduhan atau aplikasi Files, lalu ketuk berkas tersebut.</span>
+              </span>
+            </button>
+          </li>
+          <li>
+            <button class="card install-step" type="button" aria-pressed="false">
+              <span class="install-step__check" aria-hidden="true">3</span>
+              <span>
+                <span class="t-title" style="display:block;">3. Izinkan pemasangan</span>
+                <span class="t-body-sm text-muted">Bila muncul peringatan, pilih <em>Setelan</em> lalu aktifkan izin memasang aplikasi dari sumber ini. Kembali, dan lanjutkan pemasangan.</span>
+              </span>
+            </button>
+          </li>
+          <li>
+            <button class="card install-step" type="button" aria-pressed="false">
+              <span class="install-step__check" aria-hidden="true">4</span>
+              <span>
+                <span class="t-title" style="display:block;">4. Buka aplikasi</span>
+                <span class="t-body-sm text-muted">Setelah terpasang, ikon ELORA akan muncul di layar utama ponsel Anda.</span>
+              </span>
+            </button>
+          </li>
+        </ol>
+
+        <h2 class="t-h2" style="margin-bottom:1.25rem;">Jika gagal memasang</h2>
+        <div class="faq" style="margin-bottom:2.5rem;">
+          <details class="faq__item">
+            <summary class="faq__q">Muncul pesan &ldquo;aplikasi tidak terpasang&rdquo;</summary>
+            <div class="faq__a">
+              <p class="t-body-sm">Biasanya karena versi lama masih terpasang. Hapus dulu versi lama, lalu pasang ulang.
+              </p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Berkas tidak bisa dibuka</summary>
+            <div class="faq__a">
+              <p class="t-body-sm">Unduhan mungkin terputus. Hapus berkas lalu unduh ulang dengan koneksi yang stabil.
+              </p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Saya memakai iPhone</summary>
+            <div class="faq__a">
+              <p class="t-body-sm">Versi iOS belum tersedia. Hubungi kami lewat <a href="index.html#kontak"
+                  style="color:var(--brand-wisteria-700);text-decoration:underline;">formulir kontak</a> agar kami
+                kabari saat tersedia.</p>
+            </div>
+          </details>
+        </div>
+
+        <h2 class="t-h2" style="margin-bottom:1.25rem;">Riwayat versi</h2>
+        <div class="changelog">
+          <article class="card changelog__item">
+            <span class="changelog__dot" aria-hidden="true"></span>
+            <div class="row" style="margin-bottom:.5rem;">
+              <span class="t-title">ELORA v1.0.0 · 13 September 2026</span>
+              <span class="pill pill--status pill--info">Rilis awal</span>
+            </div>
+            <p class="t-body-sm text-muted">Rilis perdana aplikasi pendamping ELORA untuk Android, mencakup sinkronisasi timbangan AIoT, pelacakan makronutrien harian, histori nutrisi, dan fitur konsultasi AI.</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p class="t-label-sm">© <span id="year">2026</span> ELORA · SMA Negeri 1 Sukoharjo.</p>
+        <nav aria-label="Tautan kebijakan">
+          <a class="t-label-sm" href="privasi.html">Kebijakan privasi</a>
+          <a class="t-label-sm" href="index.html">Beranda</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+
+</html>

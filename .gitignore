@@ -1,0 +1,16 @@
+# Berkas APK besar (didistribusikan melalui GitHub Releases, bukan repo Git)
+*.apk
+
+# Folder referensi & dokumen internal (tidak dipakai saat web berjalan)
+arc-library-main/
+ui-components-main/
+PRD/
+
+# Foto mentah member beresolusi besar (web memakai versi .webp)
+assets/img/member/*.jpeg
+assets/img/member/*.JPEG
+
+# Berkas sistem & editor
+.DS_Store
+Thumbs.db
+.vercel
